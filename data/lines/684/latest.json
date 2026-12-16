@@ -1,175 +1,38 @@
 {
   "hat_no": 684,
-  "timestamp": "2026-12-15T18:28:20.976061+03:00",
-  "timestamp_unix": 1797348500,
-  "buses_on_route": [
-    {
-      "OtobusId": 9052,
-      "Yon": 0,
-      "KoorY": "27,06671333",
-      "KoorX": "38,39837",
-      "hareket_metre": null,
-      "hiz_kmh": null,
-      "gps_lag": false,
-      "trafik_kume": 0
-    },
-    {
-      "OtobusId": 14012,
-      "Yon": 1,
-      "KoorY": "27,062745",
-      "KoorX": "38,40466833",
-      "hareket_metre": null,
-      "hiz_kmh": null,
-      "gps_lag": false,
-      "trafik_kume": 0
-    },
-    {
-      "OtobusId": 9052,
-      "Yon": 0,
-      "KoorY": "27,06390167",
-      "KoorX": "38,40488667",
-      "hareket_metre": null,
-      "hiz_kmh": null,
-      "gps_lag": false,
-      "trafik_kume": 0
-    },
-    {
-      "OtobusId": 9030,
-      "Yon": 1,
-      "KoorY": "26,93443333",
-      "KoorX": "38,37857167",
-      "hareket_metre": null,
-      "hiz_kmh": null,
-      "gps_lag": false,
-      "trafik_kume": 0
-    },
-    {
-      "OtobusId": 12490,
-      "Yon": 0,
-      "KoorY": "26,807385",
-      "KoorX": "38,35431333",
-      "hareket_metre": null,
-      "hiz_kmh": null,
-      "gps_lag": false,
-      "trafik_kume": 0
-    },
-    {
-      "OtobusId": 30001,
-      "Yon": 0,
-      "KoorY": "26,88112333",
-      "KoorX": "38,37060667",
-      "hareket_metre": null,
-      "hiz_kmh": null,
-      "gps_lag": false,
-      "trafik_kume": 0
-    },
-    {
-      "OtobusId": 14012,
-      "Yon": 1,
-      "KoorY": "26,80917833",
-      "KoorX": "38,354975",
-      "hareket_metre": null,
-      "hiz_kmh": null,
-      "gps_lag": false,
-      "trafik_kume": 0
-    }
-  ],
+  "timestamp": "2026-12-16T10:26:33.072748+03:00",
+  "timestamp_unix": 1797405993,
+  "buses_on_route": [],
   "approaching": {
     "baslangic_gidis": [
       {
-        "KalanDurakSayisi": 12,
+        "KalanDurakSayisi": 9,
         "HattinYonu": 2,
-        "KoorY": "26,809155",
+        "KoorY": "26,76644",
         "BisikletAparatliMi": false,
-        "KoorX": "38,35524167",
-        "EngelliMi": false,
-        "HatNumarasi": 684,
-        "HatAdi": "F.ALTAY - URLA (EKSPRES)",
-        "OtobusId": 13034
-      },
-      {
-        "KalanDurakSayisi": 12,
-        "HattinYonu": 2,
-        "KoorY": "26,807385",
-        "BisikletAparatliMi": false,
-        "KoorX": "38,35431333",
-        "EngelliMi": false,
-        "HatNumarasi": 684,
-        "HatAdi": "F.ALTAY - URLA (EKSPRES)",
-        "OtobusId": 12490
-      },
-      {
-        "KalanDurakSayisi": 12,
-        "HattinYonu": 2,
-        "KoorY": "26,80706333",
-        "BisikletAparatliMi": false,
-        "KoorX": "38,354155",
-        "EngelliMi": false,
-        "HatNumarasi": 684,
-        "HatAdi": "F.ALTAY - URLA (EKSPRES)",
-        "OtobusId": 13033
-      },
-      {
-        "KalanDurakSayisi": 12,
-        "HattinYonu": 2,
-        "KoorY": "26,809155",
-        "BisikletAparatliMi": false,
-        "KoorX": "38,35524167",
-        "EngelliMi": false,
-        "HatNumarasi": 684,
-        "HatAdi": "F.ALTAY - URLA (EKSPRES)",
-        "OtobusId": 13035
-      },
-      {
-        "KalanDurakSayisi": 16,
-        "HattinYonu": 2,
-        "KoorY": "27,06671333",
-        "BisikletAparatliMi": false,
-        "KoorX": "38,39837",
+        "KoorX": "38,328445",
         "EngelliMi": false,
         "HatNumarasi": 684,
         "HatAdi": "F.ALTAY - URLA (EKSPRES)",
         "OtobusId": 9565
       },
       {
-        "KalanDurakSayisi": 16,
+        "KalanDurakSayisi": 9,
         "HattinYonu": 2,
-        "KoorY": "27,01434667",
+        "KoorY": "26,76644",
         "BisikletAparatliMi": false,
-        "KoorX": "38,39687333",
-        "EngelliMi": false,
-        "HatNumarasi": 684,
-        "HatAdi": "F.ALTAY - URLA (EKSPRES)",
-        "OtobusId": 30101
-      },
-      {
-        "KalanDurakSayisi": 16,
-        "HattinYonu": 2,
-        "KoorY": "27,01434667",
-        "BisikletAparatliMi": false,
-        "KoorX": "38,39687333",
-        "EngelliMi": false,
-        "HatNumarasi": 684,
-        "HatAdi": "F.ALTAY - URLA (EKSPRES)",
-        "OtobusId": 30102
-      },
-      {
-        "KalanDurakSayisi": 16,
-        "HattinYonu": 2,
-        "KoorY": "27,06671333",
-        "BisikletAparatliMi": false,
-        "KoorX": "38,39837",
+        "KoorX": "38,328445",
         "EngelliMi": false,
         "HatNumarasi": 684,
         "HatAdi": "F.ALTAY - URLA (EKSPRES)",
         "OtobusId": 9563
       },
       {
-        "KalanDurakSayisi": 16,
+        "KalanDurakSayisi": 9,
         "HattinYonu": 2,
-        "KoorY": "27,06671333",
+        "KoorY": "26,76644",
         "BisikletAparatliMi": false,
-        "KoorX": "38,39837",
+        "KoorX": "38,328445",
         "EngelliMi": false,
         "HatNumarasi": 684,
         "HatAdi": "F.ALTAY - URLA (EKSPRES)",
@@ -178,24 +41,46 @@
       {
         "KalanDurakSayisi": 16,
         "HattinYonu": 2,
-        "KoorY": "26,88112333",
+        "KoorY": "26,94761833",
         "BisikletAparatliMi": false,
-        "KoorX": "38,37060667",
+        "KoorX": "38,3879",
         "EngelliMi": false,
         "HatNumarasi": 684,
         "HatAdi": "F.ALTAY - URLA (EKSPRES)",
-        "OtobusId": 30001
+        "OtobusId": 9011
       },
       {
         "KalanDurakSayisi": 16,
         "HattinYonu": 2,
-        "KoorY": "27,01459667",
+        "KoorY": "26,94721167",
         "BisikletAparatliMi": false,
-        "KoorX": "38,39684833",
+        "KoorX": "38,38768167",
         "EngelliMi": false,
         "HatNumarasi": 684,
         "HatAdi": "F.ALTAY - URLA (EKSPRES)",
-        "OtobusId": 30103
+        "OtobusId": 9568
+      },
+      {
+        "KalanDurakSayisi": 16,
+        "HattinYonu": 2,
+        "KoorY": "26,94761833",
+        "BisikletAparatliMi": false,
+        "KoorX": "38,3879",
+        "EngelliMi": false,
+        "HatNumarasi": 684,
+        "HatAdi": "F.ALTAY - URLA (EKSPRES)",
+        "OtobusId": 9567
+      },
+      {
+        "KalanDurakSayisi": 16,
+        "HattinYonu": 2,
+        "KoorY": "26,94761833",
+        "BisikletAparatliMi": false,
+        "KoorX": "38,3879",
+        "EngelliMi": false,
+        "HatNumarasi": 684,
+        "HatAdi": "F.ALTAY - URLA (EKSPRES)",
+        "OtobusId": 9566
       }
     ],
     "baslangic_donus": []
