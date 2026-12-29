@@ -1,39 +1,8 @@
 {
   "hat_no": 684,
-  "timestamp": "2026-12-28T21:05:41.151881+03:00",
-  "timestamp_unix": 1798481141,
-  "buses_on_route": [
-    {
-      "OtobusId": 9012,
-      "Yon": 1,
-      "KoorY": "26,83959833",
-      "KoorX": "38,36998333",
-      "hareket_metre": null,
-      "hiz_kmh": null,
-      "gps_lag": false,
-      "trafik_kume": 0
-    },
-    {
-      "OtobusId": 9012,
-      "Yon": 1,
-      "KoorY": "0",
-      "KoorX": "0",
-      "hareket_metre": null,
-      "hiz_kmh": null,
-      "gps_lag": false,
-      "trafik_kume": 0
-    },
-    {
-      "OtobusId": 30008,
-      "Yon": 1,
-      "KoorY": "26,75535167",
-      "KoorX": "38,32645",
-      "hareket_metre": null,
-      "hiz_kmh": null,
-      "gps_lag": false,
-      "trafik_kume": 0
-    }
-  ],
+  "timestamp": "2026-12-29T04:47:03.943987+03:00",
+  "timestamp_unix": 1798508823,
+  "buses_on_route": [],
   "approaching": {
     "baslangic_gidis": [],
     "baslangic_donus": []
