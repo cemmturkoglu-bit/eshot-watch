@@ -1,11 +1,11 @@
 {
-  "timestamp": "2027-01-01T18:20:04.866138+03:00",
+  "timestamp": "2027-01-02T00:44:13.043625+03:00",
   "lines": [
     {
       "hat_no": 684,
       "ad": "Urla - F.Altay Ekspres",
-      "arac_sayisi": 6,
-      "timestamp": "2027-01-01T09:35:21.767401+03:00",
+      "arac_sayisi": 0,
+      "timestamp": "2027-01-02T00:44:13.043152+03:00",
       "gps_lag": 0
     }
   ]
